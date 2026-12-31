@@ -1,0 +1,44 @@
+{
+  "fashion": {
+    "cases": 12,
+    "checked": 133008,
+    "mismatches": 0,
+    "incorrect": 0,
+    "maxDifference": 0.000002384185791015625,
+    "firstMs": 396,
+    "repeatMs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "color": {
+    "cases": 12,
+    "checked": 577656,
+    "mismatches": 0,
+    "incorrect": 0,
+    "maxDifference": 0.00000476837158203125,
+    "firstMs": 19,
+    "repeatMs": [
+      4,
+      5,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  }
+}

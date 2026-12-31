@@ -1,0 +1,14 @@
+.venv/
+.model-env/
+.cache/
+node_modules/
+dist/
+__pycache__/
+reports/fixtures/
+*.log
+.vercel/
+.env*
+*.pth
+*.zip
+Site Plan/
+reports/sample-selection.png

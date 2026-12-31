@@ -1,0 +1,71 @@
+{
+  "torch": "2.7.1+cu118",
+  "fashion": {
+    "checkpoint": "CCN_FashionMNIST_m_03.pth",
+    "sha256": "4a6096d0dd874b5512577e60827aaf938add8a07f63ab8eb9fe61d85b04ac134",
+    "labels": [
+      "T-shirt/top",
+      "Trouser",
+      "Pullover",
+      "Dress",
+      "Coat",
+      "Sandal",
+      "Shirt",
+      "Sneaker",
+      "Bag",
+      "Ankle boot"
+    ],
+    "correct": 8813,
+    "total": 10000,
+    "repeatMatches": true,
+    "errors": {
+      "T-shirt/top": 153,
+      "Trouser": 26,
+      "Pullover": 244,
+      "Dress": 92,
+      "Coat": 157,
+      "Sandal": 25,
+      "Shirt": 345,
+      "Sneaker": 58,
+      "Bag": 45,
+      "Ankle boot": 42
+    },
+    "onnxBytes": 33296,
+    "onnxHash": "3c19d99b3c6125883a08469b9ecb4c151de79e38a9617ce85519fdb442cba5b9",
+    "onnx": "1.18.0"
+  },
+  "color": {
+    "checkpoint": "CNN_CIFAR10.pth",
+    "sha256": "3e75f87bac0afbb51145b8849941a6cb2115a04709d397369776a8ecbc177b22",
+    "labels": [
+      "airplane",
+      "automobile",
+      "bird",
+      "cat",
+      "deer",
+      "dog",
+      "frog",
+      "horse",
+      "ship",
+      "truck"
+    ],
+    "correct": 8128,
+    "total": 10000,
+    "repeatMatches": true,
+    "errors": {
+      "airplane": 178,
+      "automobile": 96,
+      "bird": 299,
+      "cat": 398,
+      "deer": 236,
+      "dog": 222,
+      "frog": 140,
+      "horse": 108,
+      "ship": 101,
+      "truck": 94
+    },
+    "onnxBytes": 428470,
+    "onnxHash": "644c0ef745643e83082065fe1ff839a291787d4b8da40138b5995a986b3150f2",
+    "onnx": "1.18.0"
+  }
+}

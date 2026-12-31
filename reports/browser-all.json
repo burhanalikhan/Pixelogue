@@ -1,0 +1,50 @@
+[
+  {
+    "name": "chrome",
+    "version": "158.0.8127.108",
+    "firstPredictionsMs": [
+      1054,
+      137
+    ],
+    "photoAssetRequests": [
+      "inference-DUF5CPU9.js",
+      "ort-wasm-simd-threaded-CxTQ5xH-.wasm",
+      "fashion.onnx",
+      "color.onnx"
+    ],
+    "storageEntries": 0,
+    "failedModelFallback": true
+  },
+  {
+    "name": "firefox",
+    "version": "162.0.1",
+    "firstPredictionsMs": [
+      926,
+      174
+    ],
+    "photoAssetRequests": [
+      "inference-DUF5CPU9.js",
+      "ort-wasm-simd-threaded-CxTQ5xH-.wasm",
+      "fashion.onnx",
+      "color.onnx"
+    ],
+    "storageEntries": 0,
+    "failedModelFallback": true
+  },
+  {
+    "name": "webkit",
+    "version": "27.2",
+    "firstPredictionsMs": [
+      1070,
+      171
+    ],
+    "photoAssetRequests": [
+      "inference-DUF5CPU9.js",
+      "ort-wasm-simd-threaded-CxTQ5xH-.wasm",
+      "fashion.onnx",
+      "color.onnx"
+    ],
+    "storageEntries": 0,
+    "failedModelFallback": true
+  }
+]

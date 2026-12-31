@@ -1,5 +1,7 @@
 # Pixelogue
 
+**Live website** · [pixelogue-phi.vercel.app](https://pixelogue-phi.vercel.app/)
+
 Play six rounds against Burhan Ali Khan’s Fashion-MNIST and CIFAR-10 classifiers. Open a result to inspect the model input, try a max pooling calculation and follow the matching PyTorch code. Photo lab handles personal pictures in the browser.
 
 ## Run the website
